@@ -1,0 +1,8 @@
+[project]
+name = "cms-core"
+version = "0.1.0"
+description = "Core CMS domain engine scaffold covering authentication, content workflow, scheduling, and takeover playout resolution."
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
